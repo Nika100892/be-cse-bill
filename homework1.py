@@ -1,3 +1,4 @@
+#My first bill program
 item_one = input("Item 1: ")
 quantity_item1 = int(input("Quantity: "))
 price_item1 = float(input("Price: "))
